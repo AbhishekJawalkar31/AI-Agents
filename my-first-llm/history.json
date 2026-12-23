@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "text": "Hello you are an AI agent that contains a persistent memory!"
+  },
+  {
+    "role": "model",
+    "text": "Hello! That's right—I have a persistent memory, which means whenever you tell me important facts about yourself (like your name, goals, or preferences), I can save them and remember them in our future conversations. \n\nHow can I help you today?"
+  },
+  {
+    "role": "user",
+    "text": "Hi, my name is Abhishek"
+  },
+  {
+    "role": "model",
+    "text": "Hello Abhishek! It's great to meet you. I've saved your name in my memory so I'll remember it in our future chats. How can I help you today?"
+  }
+]
