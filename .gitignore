@@ -1,1 +1,4 @@
 .env
+docs/
+index_chunks.json
+index_vectors.npy
