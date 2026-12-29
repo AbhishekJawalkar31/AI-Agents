@@ -29,6 +29,7 @@ def read_file(path: Path) -> str:
     if path.suffix.lower() == ".pdf":
         reader = PdfReader(str(path))
         return "\n".join(page.extract_text() or "" for page in reader.pages)
+    # for non-pdf files
     return path.read_text(encoding="utf-8", errors="ignore")
 
 
@@ -71,6 +72,7 @@ def embed_documents(chunks: list[dict]) -> np.ndarray:
         print(f"  embedded {min(i + BATCH_SIZE, len(chunks))}/{len(chunks)} chunks")
     return np.array(vectors, dtype=np.float32)
 
+# Finished till here
 
 def embed_query(question: str) -> np.ndarray:
     # Query format must match the document format above
