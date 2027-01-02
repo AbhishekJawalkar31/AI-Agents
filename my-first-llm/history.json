@@ -14,5 +14,21 @@
   {
     "role": "model",
     "text": "Hello Abhishek! It's great to meet you. I've saved your name in my memory so I'll remember it in our future chats. How can I help you today?"
+  },
+  {
+    "role": "user",
+    "text": "what does the greenleaf.md contains"
+  },
+  {
+    "role": "model",
+    "text": "Based on your documents, the file **greenleaf_library_guide.md** contains the member guide for the Greenleaf Community Library in Nashik. Here is a summary of what it covers:\n\n* **Overview:** Opened in July 2015, holds 42,000 books, seats 180 readers, and the head librarian is Sunita Deshpande.\n* **Opening Hours:** \n  * Tuesday to Friday: 9:00 am to 8:00 pm\n  * Saturday and Sunday: 10:00 am to 6:00 pm\n  * Monday: Closed\n* **Membership Plans:** Details yearly fees, books allowed at a time, and loan periods for Student (Rs 300), Adult (Rs 700), and Family (Rs 1,500) plans, plus a refundable Rs 500 deposit rule.\n* **Borrowing Rules:** Renewal limits, late fees (Rs 3 per book per day), lost book policies, and reference book restrictions.\n* **Facilities:** Information on study rooms, 12 computer terminals, and printing costs.\n* **Events:** Story hour, coding club, and book discussion schedules.\n* **FAQ:** Rules regarding online book reservations (held for 3 days) and food/drink policies (food only in the ground floor café, water bottles allowed everywhere)."
+  },
+  {
+    "role": "user",
+    "text": "exit"
+  },
+  {
+    "role": "model",
+    "text": "Goodbye, Abhishek! Have a great day, and feel free to reach out whenever you need anything else."
   }
 ]
